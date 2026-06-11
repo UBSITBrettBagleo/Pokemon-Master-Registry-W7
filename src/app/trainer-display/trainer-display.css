@@ -1,0 +1,10 @@
+.container{
+    padding:20px;
+  }
+  
+  .trainer-card{
+    border:1px solid #ccc;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+  }
